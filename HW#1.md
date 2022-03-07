@@ -2,12 +2,13 @@
 
 ## GIT
 
-Git is a version control system that is based on Directed Acyclic Graph. This graph has its direction from the most recent commit(s) to the oldest.
+Git is a version control system that is based on Directed Acyclic Graph. This graph has its direction from the most recent commit(s) to the oldest. `git log` with `--graph` option draws this graph.
 
 There are 3 areas in git: working directory, staging area (index), and commit history.
 Your changes on the disk are on the working directory.
 `git add` adds those changes to the staging area or index.
 `git commit` stamps those changes with a hash that is derived from the author, log, date, previous commit and changes. This structure is called a commit. A commit is immutable.
+
 `git rebase` shall never be used on remote repositories as it will deviate all the contributors' commit history.
 
 Commits are referenced by tags and branches. If a commit is not referenced by a tag or it is not a part of a branch, then it will be pruned by an automatic garbage collection mechanism within 2 weeks, unless otherwise forced.
