@@ -13,6 +13,9 @@ There are 3 areas in git: working directory, staging area (index), and commit hi
 
 Commits are referenced by tags and branches. If a commit is not referenced by a tag or it is not a part of a branch, then it will be pruned by an automatic garbage collection mechanism within 2 weeks, unless otherwise forced.
 
+A remote git repository can be created anywhere, even on your plain filesystem. 
+
+
 ## Wikidata API
 
 There are several ways to get data from Wikidata. The most crude one is getting the data as dumps. Another option is to getting the data per item.
