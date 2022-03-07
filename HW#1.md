@@ -29,7 +29,7 @@ For instance:
 > 
 > https://www.wikidata.org/wiki/Special:EntityData/Q42.json
 
-Formats that can be added are:
+Formats that can be exported are:
 * `.json`
 * `.rdf`
 * `.ttl`
