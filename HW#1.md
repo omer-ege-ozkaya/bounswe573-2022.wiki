@@ -35,3 +35,8 @@ Formats that can be exported are:
 * `.ttl`
 * `.nt`
 * `.jsonId`
+
+Other options of fetching data are:
+* Using MediaWiki API
+* Using SPARQL endpoints
+* Utilizing Bots
