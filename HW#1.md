@@ -23,6 +23,7 @@ For instance:
 
 > Standard URL
 > https://www.wikidata.org/wiki/Special:EntityData/Q42
+> 
 > URL to get json format
 > https://www.wikidata.org/wiki/Special:EntityData/Q42.json
 
