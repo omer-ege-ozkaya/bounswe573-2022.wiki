@@ -1,1 +1,1 @@
-_Custom footer_
+_Omer Ege Ozkaya bounswe573-2022 Wiki_
