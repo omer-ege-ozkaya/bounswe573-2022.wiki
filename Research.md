@@ -5,7 +5,7 @@
 Git is a version control system that is based on Directed Acyclic Graph. This graph has its direction from the most recent commit(s) to the oldest. `git log` with `--graph` option draws this graph really prettily. `--all` option includes not only the commit history you are on but also the others.
 
 There are 3 areas in git: working directory, staging area (index), and commit history.
-* Your changes on the disk are on the working directory.
+* Your files on the disk are on the working directory.
 * `git add` adds those changes to the staging area or index.
 * `git commit` stamps those changes with a hash that is derived from the author, log, date, previous commit and content. This structure is called a commit. A commit is immutable.
 
