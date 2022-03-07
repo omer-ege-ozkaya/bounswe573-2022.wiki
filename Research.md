@@ -24,7 +24,7 @@ A local repository can point to multiple remote repositories.
 
 ## Wikidata API
 
-There are several ways to get data from Wikidata. The most crude one is getting the data as dumps. Another option is to getting the data per item.
+There are several ways to get data from Wikidata. The most crude one is getting the data as dumps. Another option is getting the data per item.
 
 Each item or property on Wikidata has a persistent URI with an entity ID. By extending the data URL with a certain format suffix, the data can be gathered in formatted state.
 
