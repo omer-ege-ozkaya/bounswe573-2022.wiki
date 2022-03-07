@@ -21,10 +21,12 @@ Each item or property on Wikidata has a persistent URI with an entity ID. By ext
 
 For instance:
 
-> Standard URL
+> Standard URL:
+> 
 > https://www.wikidata.org/wiki/Special:EntityData/Q42
 > 
-> URL to get json format
+> URL to get json format:
+> 
 > https://www.wikidata.org/wiki/Special:EntityData/Q42.json
 
 Formats that can be added are:
