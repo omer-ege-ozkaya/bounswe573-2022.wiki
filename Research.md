@@ -1,4 +1,4 @@
-# Assignment: Project Repository Setup
+# HW#1 | Assignment: Project Repository Setup
 
 ## GIT
 
