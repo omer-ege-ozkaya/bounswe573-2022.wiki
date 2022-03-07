@@ -19,6 +19,8 @@ A remote git repository can be created anywhere, even on your plain filesystem.
 
 Git fast-forwards the reference during a merge if it is applicable. Otherwise it uses a merge commit to reflect the changes.
 
+A local repository can point to multiple remote repositories.
+
 
 ## Wikidata API
 
