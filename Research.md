@@ -9,6 +9,8 @@ There are 3 areas in git: working directory, staging area (index), and commit hi
 * `git add` adds those changes to the staging area or index.
 * `git commit` stamps those changes with a hash that is derived from the author, log, date, previous commit and content. This structure is called a commit. A commit is immutable.
 
+Remote operations (e.g. `git push`, `git pull`) and other related are working really efficient thanks to the hash mechanism. This hash is universally unique, and it ensures its history, content, everything is the same up to that point. Thus, after finding the recent common ancestor, just the remaining commits are transferred on the network.
+
 `git rebase` shall never be used on remote repositories as it will deviate all the contributors' commit history.
 
 Commits are referenced by tags and branches. If a commit is not referenced by a tag or it is not a part of a branch, then it will be pruned by an automatic garbage collection mechanism within 2 weeks, unless otherwise forced.
