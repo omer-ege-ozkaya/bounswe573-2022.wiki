@@ -13,3 +13,13 @@ There are 3 areas in git: working directory, staging area (index), and commit hi
 
 Commits are referenced by tags and branches. If a commit is not referenced by a tag or it is not a part of a branch, then it will be pruned by an automatic garbage collection mechanism within 2 weeks, unless otherwise forced.
 
+## Wikidata API
+
+There are several ways to get data from Wikidata. The most crude one is getting the data as dumps. Another option is to getting the data per item.
+
+Each item or property on Wikidata has a persistent URI with an entity ID. By extending the data URL with a certain format suffix, the data can be gathered in formatted state.
+
+For instance:
+
+`https://www.wikidata.org/wiki/Special:EntityData/Q42`
+`https://www.wikidata.org/wiki/Special:EntityData/Q42.json`
