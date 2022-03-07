@@ -1,1 +1,1 @@
-_Omer Ege Ozkaya bounswe573-2022 Wiki_
+_Omer Ege Ozkaya | bounswe573-2022 Wiki_
