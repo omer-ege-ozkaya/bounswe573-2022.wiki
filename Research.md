@@ -13,7 +13,9 @@ There are 3 areas in git: working directory, staging area (index), and commit hi
 
 Commits are referenced by tags and branches. If a commit is not referenced by a tag or it is not a part of a branch, then it will be pruned by an automatic garbage collection mechanism within 2 weeks, unless otherwise forced.
 
-A remote git repository can be created anywhere, even on your plain filesystem. 
+A remote git repository can be created anywhere, even on your plain filesystem.
+
+Git fast-forwards the references during a merge if it is applicable. Otherwise it uses a merge commit to reflect the changes.
 
 
 ## Wikidata API
