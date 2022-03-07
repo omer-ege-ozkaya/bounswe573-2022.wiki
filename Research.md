@@ -15,7 +15,7 @@ Commits are referenced by tags and branches. If a commit is not referenced by a 
 
 A remote git repository can be created anywhere, even on your plain filesystem.
 
-Git fast-forwards the references during a merge if it is applicable. Otherwise it uses a merge commit to reflect the changes.
+Git fast-forwards the reference during a merge if it is applicable. Otherwise it uses a merge commit to reflect the changes.
 
 
 ## Wikidata API
