@@ -49,3 +49,17 @@ Other options of fetching data are:
 * Using MediaWiki API
 * Using SPARQL endpoints
 * Utilizing Bots
+
+# HW#2 | Basic Web Application Creation
+
+## Github
+
+Projects host project boards. Project boards can be considered as Kanban boards. There are various templates. There is also automation on those boards.
+
+Issues allow for discussion. Can be made related to a pull request or branch. Can be attached to projects and milestones.
+
+# Django
+
+Python based framework for web development. Has a broad range of database support like MySQL, PostgreSQL, Oracle; the default is SQLite. Works on a template based structure embedded into HTML documents.
+
+Comes with prebuilt features such as admin panel. Developer does not deal with database management, everything is dealt with under the hood.
