@@ -9,3 +9,8 @@
 ## Week 2 (2022-03-08 - 2022-03-14)
 1. Exploring Github Issues, Pull Requests, Projects, Milestones ~ 2 hours
 2. Creating a basic web application using Django framework, and following Django tutorials ~ 8 hours
+
+## Week 3 (2022-03-15 - 2022-03-21)
+## Week 4 (2022-03-22 - 2022-03-28)
+## Week 5 (2022-03-29 - 2022-04-04)
+## Week 6 (2022-04-05 - 2022-03-11)
