@@ -11,6 +11,14 @@
 2. Creating a basic web application using Django framework, and following Django tutorials ~ 8 hours
 
 ## Week 3 (2022-03-15 - 2022-03-21)
+Requirements ~ 3 hours
+
 ## Week 4 (2022-03-22 - 2022-03-28)
+Scenarios ~ 2 hours
+Mockups ~ 3 hours
+
 ## Week 5 (2022-03-29 - 2022-04-04)
+Project planning ~ 4 hours
+
 ## Week 6 (2022-04-05 - 2022-03-11)
+Milestone 1 ~ 4 hours
