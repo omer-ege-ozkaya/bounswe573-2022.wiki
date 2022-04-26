@@ -27,7 +27,7 @@ Milestone 1 ~ 4 hours
 Research for CoLearn ~ 4 hours
 
 ## Week 8 (2022-04-19 - 2022-04-25)
-CoLearn first implementation ~ 8 hours
+CoLearn first implementation ~ 4 hours
 
 ## Week 9 (2022-04-26 - 2022-05-02)
 ...
