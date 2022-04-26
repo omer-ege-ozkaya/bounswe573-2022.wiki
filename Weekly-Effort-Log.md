@@ -31,15 +31,21 @@ CoLearn first implementation and research ~ 4 hours
 
 ## Week 9 (2022-04-26 - 2022-05-02)
 Post module ~
+
 Authorization module ~
 
+
 ## Week 10 (2022-05-03 - 2022-05-09)
-Main page design ~
-Category page design ~
-Post page design ~
+Main page design ~ 
+
+Category page design ~ 
+
+Post page design ~ 
+
 
 ## Week 11 (2022-05-10 - 2022-05-16)
-Database migration ~
+Database migration ~ 
+
 
 ## Week 12 (2022-05-17 - 2022-05-23)
 ...
