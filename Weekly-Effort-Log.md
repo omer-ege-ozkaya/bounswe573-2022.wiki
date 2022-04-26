@@ -24,10 +24,10 @@ Project planning ~ 4 hours
 Milestone 1 ~ 4 hours
 
 ## Week 7 (2022-04-12 - 2022-04-18)
-...
+Research for CoLearn ~ 4 hours
 
 ## Week 8 (2022-04-19 - 2022-03-25)
-...
+CoLearn first implementation ~ 8 hours
 
 ## Week 9 (2022-04-26 - 2022-05-02)
 ...
