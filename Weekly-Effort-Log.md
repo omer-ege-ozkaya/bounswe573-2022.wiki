@@ -47,10 +47,10 @@ Post page design ~
 Database migration ~ 
 
 
-## Week 12 (2022-05-17 - 2022-05-23) -- PRESENTATION WEEK!
+## Week 12 (2022-05-17 - 2022-05-23) -- PRESENTATION ON 24TH!
 Final reviews and update ~
 
 
-## Week 13 (2022-05-24 - 2022-05-30) -- DELIVERABLES WEEK!
+## Week 13 (2022-05-24 - 2022-05-30) -- DELIVERABLES ON 31TH!
 Final review and update ~
 
