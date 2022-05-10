@@ -51,6 +51,6 @@ Database migration ~
 Final reviews and update ~
 
 
-## Week 13 (2022-05-24 - 2022-05-30) -- DELIVERABLES ON 31TH!
+## Week 13 (2022-05-24 - 2022-05-30) -- DELIVERABLES ON 31ST!
 Final review and update ~
 
