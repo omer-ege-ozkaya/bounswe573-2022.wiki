@@ -205,6 +205,6 @@ If a user would like to add, all that they should do is to click “Write Post!�
 
 ![image](https://user-images.githubusercontent.com/75334593/171163158-2cf142c9-9b47-4f8a-af29-b339cc0ca6b3.png)
 
-## Test Results
+## Test Results
 
 Unit tests have been developed and used in the first days of the development. However, they have been abandoned to speed up the development process in the final days of this delivery. Already present bugs would also disrupt the testing system at the moment of this writing, and would prevent the delivery of the project.
