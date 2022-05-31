@@ -174,7 +174,8 @@ c.	docker-compose up OR docker compose up
 web_1  | Starting development server at http://0.0.0.0:8000/
 3.	With your web browser navigate to the server’s URL that has been printed in the Shell in Step 2.
 
-## User Manual
+## User Manual
+
 The site is open to everyone to browse.
 
 From the top bar a user can search the topic they are curios about from the top bar, login or sign up if they are not signed in yet.
