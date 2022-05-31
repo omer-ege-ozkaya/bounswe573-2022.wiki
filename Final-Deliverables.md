@@ -158,7 +158,7 @@ I have several pages of hand-written pseudo codes and UML diagrams, which emerge
 
 •	URL: Completed
 
-## User Manual
+## System Manual
 Installation Requirements:
 These should be installed on the system:
 •	Git
@@ -174,5 +174,29 @@ c.	docker-compose up OR docker compose up
 web_1  | Starting development server at http://0.0.0.0:8000/
 3.	With your web browser navigate to the server’s URL that has been printed in the Shell in Step 2.
 
+## User Manual
+The site is open to everyone to browse.
+
+From the top bar a user can search the topic they are curios about from the top bar, login or sign up if they are not signed in yet.
+![image](https://user-images.githubusercontent.com/75334593/171162960-97910f08-296f-4b4a-a726-be5a4db17cf9.png)
+
+After logging in the top bar will indicate the user is signed in. The user then can navigate to their profile page by clicking on their name, or log out by clicking the button.
+![image](https://user-images.githubusercontent.com/75334593/171162988-ac3cab42-c713-491a-a548-9e90165a73f1.png)
+
+The user can browse the main page:
+![image](https://user-images.githubusercontent.com/75334593/171163020-e303923e-0fbd-47b6-b5eb-99985fb62268.png)
+
+Or create a learning space according to their interest:
+![image](https://user-images.githubusercontent.com/75334593/171163068-09fa7522-592f-4bd5-878e-acb55e4ee693.png)
+
+In a learning space a user will see other colearners and articles of the learning space with a preview. There is also always a navigation right under the heading which depicts where the user is.
+![image](https://user-images.githubusercontent.com/75334593/171163101-0d2836db-29eb-4a71-bd8e-3f6a4d7020ce.png)
+
+The articles contain posts. 
+![image](https://user-images.githubusercontent.com/75334593/171163126-a0032100-2ffc-4553-ad51-7afc163d71c4.png)
+
+If a user would like to add, all that they should do is to click “Write Post!” button.
+![image](https://user-images.githubusercontent.com/75334593/171163158-2cf142c9-9b47-4f8a-af29-b339cc0ca6b3.png)
 
 ## Test Results
+Unit tests have been developed and used in the first days of the development. However, they have been abandoned to speed up the development process in the final days of this delivery. Already present bugs would also disrupt the testing system at the moment of this writing, and would prevent the delivery of the project.
