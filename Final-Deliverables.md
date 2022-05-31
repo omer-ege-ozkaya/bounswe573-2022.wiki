@@ -159,5 +159,20 @@ I have several pages of hand-written pseudo codes and UML diagrams, which emerge
 •	URL: Completed
 
 ## User Manual
+Installation Requirements:
+These should be installed on the system:
+•	Git
+•	Docker
+•	Web Browser
+
+Installation instructions with docker:
+1.	Open Shell
+a.	git clone https://github.com/omer-ege-ozkaya/bounswe573-2022.git
+b.	cd co-learn
+c.	docker-compose up OR docker compose up
+2.	Wait for this line from Shell:
+web_1  | Starting development server at http://0.0.0.0:8000/
+3.	With your web browser navigate to the server’s URL that has been printed in the Shell in Step 2.
+
 
 ## Test Results
