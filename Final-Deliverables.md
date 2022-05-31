@@ -82,12 +82,81 @@ In its final state, there is no code or design in the working system that is tak
 
 
 ## Design (Software & Mockups)
+### UML
+![image](https://user-images.githubusercontent.com/75334593/171162442-cf30ff52-4985-4380-878e-3b435fb13fda.png)
+
+![image](https://user-images.githubusercontent.com/75334593/171162454-45ec02f2-9f2e-43b5-b0aa-74e5e8716c37.png)
+
+I have several pages of hand-written pseudo codes and UML diagrams, which emerged during the development process. However, most of them are unreadable because of my bad handwriting and I do not see any value of them being here. On the other hand, I will include an important one among them, the elementary models of the Co-Learn application. This UML have later been changed slightly: the User model became the Profile model, which has two fields: profile picture and user, which the latter points to the Django’s original “auth.user” model.
+
+![image](https://user-images.githubusercontent.com/75334593/171162486-893386b1-d320-428d-a6d5-956b06053c07.png)
+
+### Mockups
+![image](https://user-images.githubusercontent.com/75334593/171162521-1c93a9ef-4377-4b37-82e1-f897e5103730.png)
+![image](https://user-images.githubusercontent.com/75334593/171162540-f9aacef8-ec17-482f-a2e4-aa5b53b503e7.png)
+![image](https://user-images.githubusercontent.com/75334593/171162553-2cc1b632-7a0e-44ca-b35f-7086141766a8.png)
+![image](https://user-images.githubusercontent.com/75334593/171162564-f36565ec-60fc-4d26-9796-1df29e63ffd8.png)
 
 ## Status of the Project
 
-## Status of Deployment
+•	Visitors should be able to browse. Completed
 
-## System Manual
+•	Visitors should be able to sign up. Completed
+
+•	Users should be able to browse. Completed
+
+•	Users should be able to sign in. Completed
+
+•	Users should be able to list categories. Completed
+
+•	Users should be able to follow categories. Completed
+
+•	Users should be able to list topic. Completed
+
+•	Users should be able to follow topics. Cancelled as the structure changed.
+
+•	Users should be able to preview courses. Completed
+
+•	Users should be able to enroll courses.  Cancelled as the structure changed.
+
+•	Users should be able to post questions. Completed
+
+•	Users should be able to create discussion spaces. Completed
+
+•	Users should be able to edit their posts. Completed
+
+•	Users should be able to edit their profiles. Partially
+
+•	Users should be able to upload videos. Incomplete
+
+•	Users should be able to upload pictures. Partially
+
+•	Users should be able to rate the contents. Partially
+
+•	Users should be able to favorite any content. Incomplete
+
+•	Users should be able to create multiple favorites lists. Incomplete
+
+•	Users should be able to change the speed of the video content. Incomplete
+
+•	Users should be able to change the speed of the audio content. Incomplete
+
+•	Admins should be able to see all the content. Completed
+
+•	Admins should be able to remove any content. Completed
+
+•	Admins should be able to edit any content. Completed
+
+•	Admins should be able to ban any users. Incomplete
+
+•	Admins should be able to remove any ban. Incomplete
+
+•	EXTRA (Not in the original requirements): Search Completed
+
+## Status of Deployment
+•	Dockerization: Completed
+
+•	URL: Completed
 
 ## User Manual
 
